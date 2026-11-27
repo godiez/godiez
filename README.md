@@ -1,6 +1,6 @@
 ### Hola, soy Diego
 
-Ingeniero de software. Hago cosas para la web y últimamente intento lanzar mis propios productos.
+Ingeniero de software. Actualmente desarrollo sistemas multiagente con [ADK](https://adk.dev/) en [Azurally](https://azurally.com/). También intento lanzar mis propios productos.
 
 ---
 
@@ -31,7 +31,7 @@ Ingeniero de software. Hago cosas para la web y últimamente intento lanzar mis 
 
 <br>
 
-**Hi, I'm Diego.** Software engineer. I build things for the web, and lately I am trying to ship my own products.
+**Hi, I'm Diego.** Software engineer. I currently build multi-agent systems with [ADK](https://adk.dev/) at [Azurally](https://azurally.com/). On the side, I'm working on launching my own products.
 
 **GiftList** — *Paste a link. Get a gift list.* Drop in any product URL and the name, image and price fill themselves in. Share the list, and guests quietly reserve gifts, so nobody buys the same thing twice. Try it at **[giftlistapp.es](https://giftlistapp.es/)**.
 
